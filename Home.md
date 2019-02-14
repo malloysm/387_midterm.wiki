@@ -1,8 +1,10 @@
 ECE387 Midterm: WS2812B LED Strip interfaced with Arduino
 
+
 Abstract
 
 This project provides a tutorial on interfacing a WS2812B LED Strip with and Arduino to create a custom sized LED Matrix, which will allow the user to display pixel art and simple animations (i.e. Christmas Light displays).
+
 
 Background
 
