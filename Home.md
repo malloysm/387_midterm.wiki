@@ -1,4 +1,5 @@
-# ECE387 Midterm: WS2812B LED Strip interfaced with Arduino
+# ECE387 Midterm
+# WS2812B LED Strip interfaced with Arduino
 
 
 ## Abstract
