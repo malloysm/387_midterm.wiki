@@ -67,3 +67,6 @@ Example, using our Draw and ColorMap matrices defined above with a delay of 50 m
 
 
 The CustomDraw functions work similarly to the LightEmUp function. They contain an extra for loop that counts up. For each value, every coordinate of the 'Draw' matrix is checked - if the value equals the counter a change is made, if not nothing happens. On the very first run before the counter is incremented, the maximum value of the 'Draw' matrix is found and set as the value to count to (as long as it is not higher than NUM_LEDS).
+
+### A Final Note
+The ColorMap matrices are not memory efficient, so I recommend only using them to change a large amount of pixels/LEDs at once. Changing one LED at a time is much more efficient, but also more time consuming and harder to visualize. Find out what works best for you, I hope you find this code useful and make some great art with it!
