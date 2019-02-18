@@ -14,9 +14,13 @@ This function takes a 'ColorMap' matrix, assigns the colors to the respective LE
 
 A '**ColorMap**' is my term for a matrix whose values point to the memory location of the user defined colors. This allows the user to visually map their pixel art in matrix form. For example, where `NumberOfRows=3` and `NumberOfColumns=5`, and the user has assigned the variables `R`, `B`, and `G` as arrays of 3 numbers 0-255:
 `uint8_t *ColorMap1[NumberOfRows][NumberOfColumns] = {
+
 {R, R, B, B, B},
+
 {B, B, B, B, B},
+
 {G, G, G, G, G},
+
 };` 
 
 With a ColorMap defined, the function can be easily called: `LightEmUp(ColorMap1);` which finds and assings color values with the code: `CRGB(*(ColorMap[row][column]),*((ColorMap[row][column])+1),*((ColorMap[row][column])+2));`
