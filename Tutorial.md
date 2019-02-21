@@ -40,11 +40,16 @@ _4b.)_ Power through a separate supply. The manufacturer of my LED strip suggest
 
 **Step 6**. Download my demo code and open it in the Arduino application. You can run it as is on your LED matrix (even if your dimensions are different - it just might be cutoff or slightly distorted). Once you start editing the code to match your matrix dimensions, my pixel art will no longer work.
 
+Click the image to watch the demo in action:
+[![Watch the video](https://img.youtube.com/vi/Hkixe17eoJc/maxresdefault.jpg)](https://youtu.be/Hkixe17eoJc)
+
 **Step 7**. Edit the code to match your matrix dimensions (`Lines 12,13,81,106,138`), number of LEDS (`Line 7`), brightness level (`Line 8`), and the layout of your matrix (serpentine or conventional) (`Line 16`). Read the comments in the code, they are very helpful for understanding what is happening.
 
 **Step 8**. Edit the shift. In `Line 72` I have applied a shift of one to the left to offset the shift right I made in the setup of my matrix I mentioned earlier. If your first LED on the first row is in the correct position comment out this line of code. Or change the value to match how offset your first LED is to the rest of the matrix.
 
-**Step 9**. Make all your changes to create pixel art in the `void loop()` function. My functions you can use are described in the tab to the right, and are also described/demonstrated in the code. Use a color picker to define RGB colors by pasting `uint8_t 'Single Letter Variable'[3] = {R,G,B};` at the top of the loop function and editing the RGB values and variable name. This allows you to use that variable in a pointer matrix. Create a matrix as shown in the image below that matches the number of columns and rows you defined. Each row needs to be started with `{` and ended with `},` and each "LED" or "pixel" inside needs separated with a `,`. The number of spaces between values does not matter. I also suggest adding comments to keep track of the columns and rows, as in the image below. Make sure to start the count at 0.
+**Step 9**. Make all your changes to create pixel art in the `void loop()` function. My functions you can use are described in the tab to the right, and are also described/demonstrated in the code. Use a color picker to define RGB colors by pasting `uint8_t 'Single Letter Variable'[3] = {R,G,B};` at the top of the loop function and editing the RGB values and variable name. This allows you to use that variable in a pointer matrix. Create a matrix as shown in the image below that matches the number of columns and rows you defined. Each row needs to be started with `{` and ended with `},` and each "LED" or "pixel" inside needs separated with a `,`. The number of spaces between values does not matter. I also suggest adding comments to keep track of the columns and rows, as used in the demo code. Make sure to start the count at 0.
+
+**Step 10**. Upload your code to the Arduino and watch your pixel art come to life!
 
 
 
