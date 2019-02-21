@@ -22,7 +22,7 @@ Links to the devices I used are provided.
 
 **Step 2**. Determine how to mount your LED strip(s). I would suggest using Pegboard and Zipties to make it look nice. Or you can use cardboard and packing tape, like me.
 
-Image here, with arrows,words
+![Image of Matrix Layout](https://drive.google.com/file/d/1rMzhqj_gAdK19k65p1ODa9bonJBsnYhE/view?usp=sharing)
 
 **Step 3**. Set up your LED strip matrix with dimensions of your choosing, run the strips horizontally to the ground - starting at the upper left hand corner. I made my matrix 15 (columns) by 10 (rows) = 150 LEDs total. Make sure all rows are the same length for simplicity (the first and last rows can be exceptions, though this will require applying a shift in the code). To avoid having the factory soldered joint at the bend at the edges my first row is only 14 LEDs, thus I will apply a shift in the code for it to work properly (this will be discussed later).
 
