@@ -13,7 +13,4 @@ The project makes use of the [FastLED](http://fastled.io/) library, which has be
 
 ## Other Helpful Tutorials
 
-I read through these tutorials to familiarize myself with using an WS2812B LED strip with an Arduino. I also played around with the example programs included in the FastLED.h library, which was even more useful for understanding how to interface the strip with the Arduino.
-
-* Link1
-* Link2
+I read through tutorials (see References) to familiarize myself with using an WS2812B LED strip with an Arduino. I also played around with the example programs included in the FastLED.h library, which was even more useful for understanding how to interface the strip with the Arduino.
