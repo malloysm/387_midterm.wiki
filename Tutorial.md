@@ -1,4 +1,4 @@
-Follow this to find out what you need to do to build your own custom LED matrix and get it working quickly. The number or size or the number of LEDS/m of LED strips can be modified to fit your needs.
+Follow this to find out what you need to do to build your own custom LED matrix and get it working quickly. The size or the number of LEDS/m of LED strips can be modified to fit your needs.
 
 # **Materials**
 
