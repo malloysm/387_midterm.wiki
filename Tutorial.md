@@ -24,7 +24,7 @@ Links to the devices I used are provided.
 
 ![Image of LED Layout](https://github.com/malloysm/387_midterm/blob/master/LED_show_matrix.png?raw=true)
 
-**Step 3**. Set up your LED strip matrix with dimensions of your choosing, run the strips horizontally to the ground - starting at the upper left hand corner. I made my matrix 15 (columns) by 10 (rows) = 150 LEDs total. Make sure all rows are the same length for simplicity (the first and last rows can be exceptions, though this will require applying a shift in the code). To avoid having the factory soldered joint at the bend at the edges my first row is only 14 LEDs, thus I will apply a shift in the code for it to work properly (this will be discussed later).
+**Step 3**. Set up your LED strip matrix with dimensions of your choosing, **run the strips horizontally - starting at the upper left hand corner**. I made my matrix 15 (columns) by 10 (rows) = 150 LEDs total. Make sure all rows are the same length for simplicity (the first and last rows can be exceptions, though this will require applying a shift in the code). To avoid having the factory soldered joint at the bend at the edges my first row is only 14 LEDs, thus I will apply a shift in the code for it to work properly (this will be discussed later).
 
 ![Image of need for LED Shift](https://github.com/malloysm/387_midterm/blob/master/LED_shift.png?raw=true)
 
