@@ -8,10 +8,10 @@ Example, create 'Y' as a variable for yellow: `uint8_t Y[3] = {255,255,0};`
 
 I did not make this function, it is from the `XYmatrix.ino` example code that is included in the FastLED library. However, I did modify it slightly.
 
-The function is called like this: `XY(row number, column number)`. This takes the matrix coordinates of an LED (counting from the upper left corner of the matrix) and converts it to corresponding LED number. This is done by first checking if the layout of the matrix is serpentine or not, and then performing a simple calculation. I added some simple code that you can use to shift the output value in case your first row is not the same length as the rest of your matrix. I also added a check, using modulo, that will not allow a value higher than `NUM_LEDS` to be returned (instead it is wrapped back to 0), which is useful with shifting and prevents overflow.
+The function is called like this: `XY(row number, column number)`. This takes the matrix coordinates of an LED (counting from the upper left corner of the matrix) and converts it to corresponding LED number. This is done by first checking if the layout of the matrix is serpentine or not, and then performing a simple calculation. I added some simple code that you can use to shift the output value (in case your first row is not the same length as the rest of your matrix). I also added a check, using modulo, that will not allow a value higher than `NUM_LEDS` to be returned (instead it is wrapped back to 0), which is useful with shifting and prevents overflow.
 
 This function is typically used within the FastLED function `leds[  ]` to assign a color to an LED.
-Example, sets LED in row 1, column 3 to Red: `leds[XY(1,3)] = CRGB(255,0,0);`
+Example - set LED in row 1, column 3 to Red: `leds[XY(1,3)] = CRGB(255,0,0);`
 
 
 ### LightEmUp
